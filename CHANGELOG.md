@@ -1,4 +1,10 @@
-﻿## [3.1.0.1]
+﻿## [3.1.0.5]
+
+**Novidades**
+
+* [ODSML-34214](http://odoo.tecnospeed.local/odoo/project/40/tasks/34214) - criação do campo refDFeAnt, Chave de acesso do documento fiscal anterior, no grupo de compras governamentais.
+
+## [3.1.0.1]
 
 **Novidades**
 
@@ -124,6 +130,7 @@
 ## [1.1.0.15]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
