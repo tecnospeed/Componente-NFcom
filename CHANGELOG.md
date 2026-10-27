@@ -1,4 +1,9 @@
-﻿## [3.1.0.5]
+﻿## [3.1.0.7]
+
+**Novidades**
+* [ODSML-36062](http://odoo.tecnospeed.local/odoo/project/40/tasks/36062) - Compatibilizando o componente NFCom com a NT [2026.004 v1.00](https://blog.tecnospeed.com.br/nt-rtc-2026-004-nfcom/).
+
+## [3.1.0.5]
 
 **Novidades**
 
@@ -130,6 +135,7 @@
 ## [1.1.0.15]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
