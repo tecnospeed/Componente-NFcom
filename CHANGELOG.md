@@ -1,4 +1,11 @@
-﻿## [3.1.0.7]
+﻿## [3.1.0.10]
+
+**Novidades**
+
+* [ODSML-37073](http://odoo.tecnospeed.local/odoo/project/40/tasks/37073) - Compatibilizando o componente NFCom com a NT [2026.005 v1.00 - Simples Nacional](https://blog.tecnospeed.com.br/nt-2026-005-nfcom-simples-nacional/)
+* [ODSML-37081](http://odoo.tecnospeed.local/odoo/project/40/tasks/37081) - Compatibilizando o componente NFCom com a NT [2026.004 v1.01](https://blog.tecnospeed.com.br/nt-rtc-2026-004-nfcom/)
+
+## [3.1.0.7]
 
 **Novidades**
 * [ODSML-36062](http://odoo.tecnospeed.local/odoo/project/40/tasks/36062) - Compatibilizando o componente NFCom com a NT [2026.004 v1.00](https://blog.tecnospeed.com.br/nt-rtc-2026-004-nfcom/).
@@ -135,6 +142,7 @@
 ## [1.1.0.15]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
